@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secret Love Code 💖</title>
+
+<!-- Google Font for cursive text -->
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+<div class="card">
+  <h1>Enter the code</h1>
+  <input type="password" id="secretInput" placeholder="Enter your code..." />
+  <button>Enter</button>
+  <div class="error" id="errorMsg"></div>
+</div>
+
+<script>
+    let code =document.getElementById("secretInput")
+    let message =document.getElementById("errorMsg")
+    let btn =document.querySelector("button")
+
+    btn.onclick =function(){
+        if (code.value == "1912") {
+        window.location.href ="main.html"
+    }
+    else{
+        message.textContent="Wrong code! Try again ❤️"
+        setTimeout(() => message.textContent = "", 2000);
+    }
+    }
+</script>
+</body>
+</html>
